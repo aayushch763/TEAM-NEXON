@@ -1,0 +1,8 @@
+
+{
+  "name": "LuminaSmart - AI Hotel Management System",
+  "description": "A comprehensive AI-powered hotel reservation and management platform featuring dynamic pricing, sentiment analysis, and intelligent guest assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
